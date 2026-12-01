@@ -1,4 +1,4 @@
-#Exploratory Data Analysis (EDA)
+# SWYNEX – Exploratory Data Analysis (EDA)
 
 ## Project Overview
 This project focuses on performing Exploratory Data Analysis (EDA) on a cleaned Retail Store Sales dataset. The objective is to understand sales performance, identify patterns and trends, analyse customer purchasing behaviour across different categories and payment methods, and investigate potential outliers.
